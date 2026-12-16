@@ -1,5 +1,0 @@
-__pycache__/
-.streamlit/
-.vscode/
-*.pyc
-.env
