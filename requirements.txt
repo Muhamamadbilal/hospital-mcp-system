@@ -1,0 +1,5 @@
+mcp>=1.9
+ollama>=0.4
+streamlit>=1.35
+pandas>=2.0
+pytest>=8.0
